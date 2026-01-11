@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    
+    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Main Menu</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+    .bg-main {
+        position: relative;
+        z-index: 1;
+    }
+
+    .bg-main::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: 
+            linear-gradient(rgba(80, 40, 10, 0.5), rgba(80, 40, 10, 0.5)), 
+            url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover no-repeat;
+        /* The RGBA color gives the brownish tint */
+        z-index: -1;
+    }
+</style>
+</head>
+
+<body class="bg-black text-black">
+
+    <!-- Navbar -->
+    <nav class="w-full bg-amber-100/90 py-4 fixed top-0 z-50 shadow-xl">
+    <div class="max-w-6xl mx-auto flex justify-between items-center px-4">
+        <h1 class="text-2xl font-bold text-amber-800">Rustic Spoon</h1>
+
+        <ul class="flex justify-center gap-6 font-semibold">
+    <li><a href="Home.html" target="_blank" class="hover:underline">home</a></li>
+    <li><a href="seafood.html" target="_blank" class="hover:underline">seafood</a></li>
+    <li><a href="drinks.html" target="_blank" class="hover:underline">drinks</a></li>
+    <li><a href="Desserts.html" target="_blank" class="hover:underline">desserts</a></li>
+    <li><a href="meats.html" target="_blank" class="hover:underline">meats</a></li>
+    </ul>
+    </div>
+</nav>
+
+
+    <!-- Main Section -->
+    <section class="h-screen w-full bg-main flex items-center justify-center text-center px-4">
+        <div class="bg-black bg-opacity-60 p-10 rounded-2xl shadow-2xl">
+            <h2 class="text-5xl font-bold text-yellow-400 mb-6 drop-shadow-xl">
+                Welcome to Our Menu
+            </h2>
+
+            <p class="text-xl text-gray-200 mb-8">
+                Explore the finest seafood, meats, desserts, and drinks — all in one place.
+            </p>
+
+            <div class="mt-6 grid grid-cols-2 md:grid-cols-4 gap-6">
+
+                <!-- Buttons -->
+                
+                <a href="seafood.html" target="_blank" class="bg-amber-200/90 hover:bg-amber-300 px-6 py-3 rounded-xl font-bold text-black shadow-lg "hover:underline>
+    Seafood
+</a>
+
+<a href="meats.html" target="_blank" class="bg-amber-200/90 hover:bg-amber-300 px-6 py-3 rounded-xl font-bold text-black shadow-lg" hover:underline>
+    Meats
+</a>
+
+<a href="drinks.html" target="_blank" class="bg-amber-200/90 hover:bg-amber-300 px-6 py-3 rounded-xl font-bold text-black shadow-lg"hover:underline>
+    Drinks
+</a>
+
+<a href="Desserts.html" target="_blank"  class="bg-amber-200/90 hover:bg-amber-300 px-6 py-3 rounded-xl font-bold text-black shadow-lg"hover:underline>
+    Desserts
+</a>
+    </div>
+    </div>
+    </section>
+
+</body>
+</html>

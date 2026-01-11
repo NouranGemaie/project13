@@ -1,0 +1,143 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+<style>
+@keyframes blink { 50% { border-color: transparent; } }
+
+@keyframes fadeDown {
+  0% { opacity: 0; transform: translateY(-30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeDown { animation: fadeDown 2s ease-out forwards; }
+</style>
+
+    <!-- NAVBAR -->
+    <nav class="relative bg-[#1C2435]">  <!-- Dark rustic navy -->
+      <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+        <div class="relative flex h-16 items-center justify-between">
+
+          <!-- Mobile menu button -->
+          <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
+            <button id="menu-btn" type="button" class="relative inline-flex items-center justify-center rounded-md p-2 text-[#F2C065] hover:bg-[#E9B65A]/20 hover:text-white">
+              <span class="sr-only">Open main menu</span>
+              <svg class="size-6 in-aria-expanded:hidden" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round"/>
+              </svg>
+              <svg class="size-6 not-in-aria-expanded:hidden" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Logo + Main Links -->
+          <div class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start">
+            <div class="flex shrink-0 items-center">
+              <img src="Logo.png" class="h-10 animate-pulse w-auto" />
+            </div>
+
+            <div class="hidden sm:ml-6 sm:block">
+              <div class="flex space-x-4">
+
+                <!-- ACTIVE PAGE -->
+                <a href="index.html"
+                  class="animate-fadeDown rounded-md px-3 py-2 text-sm font-medium 
+                  bg-[#E9B65A] text-[#1C2435]">
+                  Dashboard
+                </a>
+
+                <!-- OTHER PAGES -->
+                <a href="Home.html"
+                  class="animate-fadeDown rounded-md px-3 py-2 text-sm font-medium 
+                  text-[#F2C065] hover:bg-[#F5C77B] hover:text-[#1C2435]">
+                  Home
+                </a>
+
+                <a href="menu.html"
+                  class="animate-fadeDown rounded-md px-3 py-2 text-sm font-medium 
+                  text-[#F2C065] hover:bg-[#F5C77B] hover:text-[#1C2435]">
+                  Menu
+                </a>
+
+                <a href="us.html"
+                  class="animate-fadeDown rounded-md px-3 py-2 text-sm font-medium 
+                  text-[#F2C065] hover:bg-[#F5C77B] hover:text-[#1C2435]">
+                  Us
+                </a>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Right profile section -->
+          <div class="absolute inset-y-0 right-0 flex items-center pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0">
+
+            <button class="relative rounded-full p-1 text-[#F2C065] hover:text-white">
+              <span class="sr-only">View notifications</span>
+              <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31" stroke-linecap="round"/>
+              </svg>
+            </button>
+
+            <!-- Profile dropdown -->
+            <el-dropdown class="relative ml-3">
+              <button class="relative flex rounded-full">
+                <img src="WhatsApp Image 2025-10-04 at 14.43.03_c25474fa.jpg" class="size-8 rounded-full outline -outline-offset-1 outline-[#F2C065]/20" />
+              </button>
+
+              <el-menu class="w-48 bg-[#FFECCF] shadow-lg rounded-md py-1">
+                <a class="block px-4 py-2 text-sm text-[#5A3F1B] hover:bg-[#F7E7C6]">Your profile</a>
+                <a class="block px-4 py-2 text-sm text-[#5A3F1B] hover:bg-[#F7E7C6]">Settings</a>
+                <a class="block px-4 py-2 text-sm text-[#5A3F1B] hover:bg-[#F7E7C6]">Sign out</a>
+              </el-menu>
+            </el-dropdown>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <el-disclosure id="mobile-menu" hidden class="block sm:hidden">
+        <div class="space-y-1 px-2 pt-5 pb-3">
+
+          <a href="index.html"
+            class="block rounded-md px-3 py-2 bg-[#E9B65A] text-[#1C2435] text-base font-medium">
+            Dashboard
+          </a>
+
+          <a href="Home.html"
+            class="block rounded-md px-3 py-2 text-[#F2C065] hover:bg-[#F5C77B] hover:text-[#1C2435]">
+            Home
+          </a>
+
+          <a href="menu.html"
+            class="block rounded-md px-3 py-2 text-[#F2C065] hover:bg-[#F5C77B] hover:text-[#1C2435]">
+            Menu
+          </a>
+
+          <a href="us.html"
+            class="block rounded-md px-3 py-2 text-[#F2C065] hover:bg-[#F5C77B] hover:text-[#1C2435]">
+            Us
+          </a>
+
+        </div>
+      </el-disclosure>
+    </nav>
+  </head>
+
+  <!-- BODY BACKGROUND -->
+  <body class="bg-[#FFF6E4]">
+
+<script>
+  const menuBtn = document.getElementById("menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.toggleAttribute("hidden");
+  });
+</script>
+
+  </body>
+</html>
